@@ -236,17 +236,16 @@
           <p class="headline">Robotics &middot; Machine Learning &middot; Wearable Sensing &middot; Human-AI Interaction</p>
 
           <p>
-            I&rsquo;m a <strong>Ph.D. candidate in Electrical and Computer Engineering</strong> at <strong>Case Western Reserve University</strong> (expected May 2028).
-            I study how <strong>AI assistance</strong> shapes the way people learn surgical and spatial skills. I build the systems behind these studies
-            (<strong>Unity WebGL</strong> simulations, <strong>ROS 2</strong> with the <strong>da Vinci Research Kit</strong>), run experiments with <strong>300+ participants</strong>,
-            and model the resulting behavioral and physiological signals (3D motion, <strong>eye tracking</strong>, <strong>pupillometry</strong>) with <strong>machine learning</strong> and <strong>statistics</strong>.
+            I&rsquo;m a <strong>Ph.D. candidate</strong> in Electrical and Computer Engineering at <strong>Case Western Reserve University</strong> (expected May 2028).
+            I study how <strong>AI assistance</strong> changes the way people learn surgical and spatial skills, and I build the simulations, robot setups and <strong>ML pipelines</strong> behind these studies.
           </p>
 
-          <p>
-            Before my Ph.D. I studied <strong>Computer Science</strong> with a minor in <strong>Psychology</strong> at Bilkent University.
-            In Summer 2026 I built <strong>LLM pipelines on AWS</strong> as a Ph.D. Data Science Intern at <strong>Delta Air Lines</strong>.
-            I am a member of the <strong>MeRCIS</strong> and <strong>Skills-AI</strong> labs.
-          </p>
+          <ul class="stats-list">
+            <li class="stat-item"><span class="stat-num">300+</span><span class="stat-label">study participants</span></li>
+            <li class="stat-item"><span class="stat-num">230K+</span><span class="stat-label">trials analyzed</span></li>
+            <li class="stat-item"><span class="stat-num">3</span><span class="stat-label">publications</span></li>
+            <li class="stat-item"><span class="stat-num">5</span><span class="stat-label">industry internships</span></li>
+          </ul>
 
           <div class="cta-box">
             <p class="cta-status"><span class="cta-dot"></span>Open to <strong>Summer 2027</strong> research, ML and robotics internships</p>
@@ -257,6 +256,18 @@
               <a class="cta-btn" href="mailto:ilkeekas@gmail.com">Email</a>
             </div>
           </div>
+
+        </section>
+
+        <section class="selected">
+
+          <h3 class="h3 service-title">Selected Work</h3>
+
+          <ul class="selected-list">
+            <li><button class="selected-item" onclick="document.querySelectorAll('[data-nav-link]')[2].click()"><img src="./assets/images/featured/spatial_nav.png" alt="AI assistants and surgical spatial navigation"><span>AI Assistants &amp; Surgical Navigation</span></button></li>
+            <li><button class="selected-item" onclick="document.querySelectorAll('[data-nav-link]')[2].click()"><img src="./assets/images/featured/pupil.png" alt="Wearable eye tracking and cognitive load"><span>Eye Tracking &amp; Cognitive Load</span></button></li>
+            <li><button class="selected-item" onclick="document.querySelectorAll('[data-nav-link]')[2].click()"><img src="./assets/images/featured/delta.png" alt="LLM intent classification on AWS"><span>LLMs on AWS at Delta</span></button></li>
+          </ul>
 
         </section>
 
@@ -622,16 +633,16 @@
               <span>Aug 2023 — Present</span>
               <ul class="timeline-text bullets">
                 <li>
-                  <strong>AI assistants and spatial navigation skills:</strong> a <strong>Python</strong> pipeline turns 50&nbsp;Hz 3D motion recordings from <strong>300+ participants</strong> into <strong>230K+ trials</strong>, with automated integrity checks, monitoring and email alerts, and parallel processing on the university <strong>HPC</strong> cluster; <strong>mixed-effects</strong>, <strong>Bayesian</strong> and <strong>survival</strong> models test effects across users and conditions (IEEE ISMR 2025; JAIR, submitted).
+                  <strong>AI assistants and spatial navigation:</strong> Python pipeline for <strong>230K+ trials</strong> of 50&nbsp;Hz 3D motion from <strong>300+ participants</strong>, with automated checks and alerts, run on <strong>HPC</strong>; <strong>mixed-effects</strong>, <strong>Bayesian</strong> and <strong>survival</strong> models.
                 </li>
                 <li>
-                  <strong>Simulation and study infrastructure:</strong> built the interactive <strong>Unity WebGL</strong> laparoscopic probe simulation (inverse/forward kinematics, RRT) and <strong>GABLE</strong>, infrastructure for longitudinal online studies with ~700 participants (<em>Behavior Research Methods</em>, 2026).
+                  <strong>Simulation and infrastructure:</strong> <strong>Unity WebGL</strong> laparoscopic probe simulation (kinematics, RRT) and <strong>GABLE</strong> for online studies with ~700 participants.
                 </li>
                 <li>
-                  <strong>Wearable eye tracking and cognitive load:</strong> built a <strong>PsychoPy</strong> task battery with <strong>Pupil Labs Neon</strong> glasses (calibration, synchronized event markers, gaze, pupil and eye-event logs); model <strong>pupil diameter</strong>, fixations and saccades as signals of <strong>cognitive load</strong> and apply <strong>contrastive learning</strong> to eye-tracking time series.
+                  <strong>Eye tracking:</strong> <strong>PsychoPy</strong> tasks with <strong>Pupil Labs Neon</strong>; pupil, fixation and saccade features for <strong>cognitive load</strong>; <strong>contrastive learning</strong> on gaze time series.
                 </li>
                 <li>
-                  <strong>Surgical robotics:</strong> designing a study that combines <strong>EEG</strong>, pupillometry and robot kinematics to compare cognitive load on the same task across the <strong>da Vinci Research Kit</strong> (<strong>ROS 2</strong>) and laparoscopic interfaces.
+                  <strong>Surgical robotics:</strong> study design with <strong>EEG</strong> and pupillometry on the <strong>da Vinci Research Kit</strong> (<strong>ROS 2</strong>) vs. laparoscopic interfaces.
                 </li>
               </ul>
 
@@ -801,40 +812,55 @@
           <ul class="featured-list">
 
             <li class="featured-item">
-              <p class="featured-tag">Research &middot; Ph.D.</p>
-              <h4 class="h4 featured-title">AI Assistants and Surgical Spatial Navigation</h4>
-              <p class="featured-text">Do AI assistants help people learn laparoscopic navigation, or make them rely on the assistant? 300+ participants, 230K+ trials from 50&nbsp;Hz 3D motion logs, a Unity WebGL probe simulation, and mixed-effects, Bayesian and survival models.</p>
-              <p class="featured-stack">Python &middot; Unity WebGL &middot; Azure &middot; HPC &middot; Statistics</p>
+              <figure class="featured-img"><img src="./assets/images/featured/spatial_nav.png" alt="AI Assistants and Surgical Spatial Navigation" loading="lazy"></figure>
+              <div class="featured-body">
+                <p class="featured-tag">Research &middot; Ph.D.</p>
+                <h4 class="h4 featured-title">AI Assistants and Surgical Spatial Navigation</h4>
+                <p class="featured-text">Do AI assistants help people learn laparoscopic navigation, or make them rely on the assistant?</p>
+                <div class="chips"><span class="chip">Python</span><span class="chip">Unity WebGL</span><span class="chip">HPC</span><span class="chip">Mixed-effects &amp; Bayesian</span></div>
               <p class="featured-links"><a href="https://doi.org/10.1109/ISMR67322.2025.11025979" target="_blank">ISMR 2025 paper</a> &middot; <span>code released with journal publication</span></p>
+              </div>
             </li>
 
             <li class="featured-item">
-              <p class="featured-tag">Research &middot; Ongoing</p>
-              <h4 class="h4 featured-title">Wearable Eye Tracking and Cognitive Load</h4>
-              <p class="featured-text">A PsychoPy task battery (spatial n-back, perspective taking, tactile Simon, mental rotation) recorded with Pupil Labs Neon glasses. Pupil diameter, fixations and saccades as workload signals; contrastive learning on eye-tracking time series.</p>
-              <p class="featured-stack">PsychoPy &middot; Pupil Labs Neon &middot; Pupillometry &middot; IMU &middot; PyTorch</p>
+              <figure class="featured-img"><img src="./assets/images/featured/pupil.png" alt="Wearable Eye Tracking and Cognitive Load" loading="lazy"></figure>
+              <div class="featured-body">
+                <p class="featured-tag">Research &middot; Ongoing</p>
+                <h4 class="h4 featured-title">Wearable Eye Tracking and Cognitive Load</h4>
+                <p class="featured-text">Four spatial tasks recorded with Pupil Labs Neon glasses; pupil size, fixations and saccades as workload signals.</p>
+                <div class="chips"><span class="chip">PsychoPy</span><span class="chip">Eye Tracking</span><span class="chip">Pupillometry</span><span class="chip">Contrastive Learning</span></div>
+              </div>
             </li>
 
             <li class="featured-item">
-              <p class="featured-tag">Research &middot; Surgical Robotics</p>
-              <h4 class="h4 featured-title">Robotic vs. Laparoscopic Cognitive Load</h4>
-              <p class="featured-text">Study design combining EEG, pupillometry and robot kinematics to compare cognitive load on the same surgical task with the da Vinci Research Kit and a laparoscopic interface.</p>
-              <p class="featured-stack">dVRK &middot; ROS 2 &middot; EEG &middot; Eye Tracking</p>
+              <figure class="featured-img"><img src="./assets/images/featured/dvrk.png" alt="Robotic vs. Laparoscopic Cognitive Load" loading="lazy"></figure>
+              <div class="featured-body">
+                <p class="featured-tag">Research &middot; Surgical Robotics</p>
+                <h4 class="h4 featured-title">Robotic vs. Laparoscopic Cognitive Load</h4>
+                <p class="featured-text">Same surgical task on the da Vinci Research Kit and a laparoscopic interface, measured with EEG and pupillometry.</p>
+                <div class="chips"><span class="chip">dVRK</span><span class="chip">ROS 2</span><span class="chip">EEG</span><span class="chip">Eye Tracking</span></div>
+              </div>
             </li>
 
             <li class="featured-item">
-              <p class="featured-tag">Personal Project &middot; ML</p>
-              <h4 class="h4 featured-title">Discovery-Aware Music Recommendation</h4>
-              <p class="featured-text">ItemKNN, TF-IDF tag and from-scratch implicit ALS recommenders on Last.fm data (1,892 users, 17,632 artists), plus a re-ranker with a personalized exploration weight. With ALS it beat a global weight on both NDCG and novelty (p &lt; 1e-7), with bootstrap CIs and Wilcoxon tests.</p>
-              <p class="featured-stack">Python &middot; NumPy/SciPy &middot; Recommender Systems &middot; Evaluation</p>
+              <figure class="featured-img"><img src="./assets/images/featured/recsys.png" alt="Discovery-Aware Music Recommendation" loading="lazy"></figure>
+              <div class="featured-body">
+                <p class="featured-tag">Personal Project &middot; ML</p>
+                <h4 class="h4 featured-title">Discovery-Aware Music Recommendation</h4>
+                <p class="featured-text">Recommenders on Last.fm data with a re-ranker that learns how much each user likes to explore.</p>
+                <div class="chips"><span class="chip">Python</span><span class="chip">Implicit ALS</span><span class="chip">ItemKNN</span><span class="chip">Evaluation</span></div>
               <p class="featured-links"><a href="https://github.com/ilke-kas/music-discovery-recsys" target="_blank">GitHub</a></p>
+              </div>
             </li>
 
             <li class="featured-item">
-              <p class="featured-tag">Industry &middot; Delta Air Lines</p>
-              <h4 class="h4 featured-title">LLM Intent Classification on AWS</h4>
-              <p class="featured-text">End-to-end pipeline that summarizes customer conversations and classifies intent with LLMs, batch inference on SageMaker and Bedrock, RAG with embeddings and a knowledge graph, and a Streamlit app for stakeholders.</p>
-              <p class="featured-stack">LLMs &middot; AWS &middot; RAG &middot; Streamlit</p>
+              <figure class="featured-img"><img src="./assets/images/featured/delta.png" alt="LLM Intent Classification on AWS" loading="lazy"></figure>
+              <div class="featured-body">
+                <p class="featured-tag">Industry &middot; Delta Air Lines</p>
+                <h4 class="h4 featured-title">LLM Intent Classification on AWS</h4>
+                <p class="featured-text">Summarizes customer conversations and classifies intent with LLMs, served to stakeholders in a Streamlit app.</p>
+                <div class="chips"><span class="chip">LLMs</span><span class="chip">SageMaker</span><span class="chip">Bedrock</span><span class="chip">RAG</span><span class="chip">Streamlit</span></div>
+              </div>
             </li>
 
           </ul>

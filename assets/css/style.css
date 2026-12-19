@@ -2163,3 +2163,65 @@ textarea.form-input::-webkit-resizer { display: none; }
 @media (min-width: 768px) {
   .featured-item:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
+
+/* visual refresh v2 */
+.stats-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 20px 0 5px;
+}
+@media (min-width: 768px) { .stats-list { grid-template-columns: repeat(4, 1fr); } }
+.stat-item {
+  background: var(--border-gradient-onyx);
+  box-shadow: var(--shadow-2);
+  border-radius: 14px;
+  padding: 16px 12px;
+  text-align: center;
+}
+.stat-num {
+  display: block;
+  font-size: 28px;
+  font-weight: var(--fw-600);
+  color: var(--orange-yellow-crayola);
+  line-height: 1.2;
+}
+.stat-label { display: block; font-size: 13px; color: var(--light-gray-70); margin-top: 4px; }
+
+.featured-item { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.featured-img { aspect-ratio: 800 / 420; overflow: hidden; }
+.featured-img img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition-1); }
+.featured-item:hover .featured-img img { transform: scale(1.04); }
+.featured-body { padding: 16px 18px 18px; }
+.featured-text { margin-bottom: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.chip {
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: #2c2f3f;
+  color: var(--white-2);
+}
+@media (min-width: 768px) {
+  .featured-item:last-child:nth-child(odd) { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+  .featured-item:last-child:nth-child(odd) .featured-img { height: 100%; }
+}
+
+.selected { margin-bottom: 30px; }
+.selected-list { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 15px; }
+@media (min-width: 768px) { .selected-list { grid-template-columns: repeat(3, 1fr); } }
+.selected-item {
+  width: 100%;
+  text-align: left;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--border-gradient-onyx);
+  box-shadow: var(--shadow-2);
+  cursor: pointer;
+}
+.selected-item img { width: 100%; aspect-ratio: 800 / 420; object-fit: cover; transition: var(--transition-1); }
+.selected-item:hover img { transform: scale(1.04); }
+.selected-item span { display: block; padding: 10px 14px 14px; color: var(--white-2); font-size: 14px; font-weight: var(--fw-500); }
+
+.cta-status { display: block; }
+.cta-dot { display: inline-block; margin-right: 8px; vertical-align: middle; }
