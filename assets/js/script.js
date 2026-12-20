@@ -83,7 +83,7 @@ const filterFunc = function (selectedValue) {
   for (let i = 0; i < filterItems.length; i++) {
 
     if (selectedValue === "all") {
-      filterItems[i].classList.add("active");
+      filterItems[i].classList.toggle("active", !filterItems[i].hasAttribute("data-course"));
     } else if (filterItems[i].dataset.category.split(",").map(function (c) { return c.trim(); }).includes(selectedValue)) {
       filterItems[i].classList.add("active");
     } else {
@@ -157,3 +157,27 @@ for (let i = 0; i < navigationLinks.length; i++) {
 
   });
 }
+
+// course projects: hidden under "All", reachable from the Course filter or the button below the grid
+filterFunc("all");
+(function () {
+  const toggle = document.querySelector("[data-course-toggle]");
+  if (!toggle) return;
+  const btnByName = function (name) {
+    return Array.from(filterBtn).find(function (b) { return b.innerText.trim().toLowerCase() === name; });
+  };
+  const sync = function () {
+    const onCourse = selectValue.innerText.trim().toLowerCase() === "course";
+    toggle.textContent = onCourse ? "Back to main projects" : "Show course projects";
+  };
+  toggle.addEventListener("click", function () {
+    const onCourse = selectValue.innerText.trim().toLowerCase() === "course";
+    const b = btnByName(onCourse ? "all" : "course");
+    if (b) b.click();
+    sync();
+    const list = document.querySelector(".filter-list");
+    if (list && !onCourse) list.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  filterBtn.forEach(function (b) { b.addEventListener("click", sync); });
+  selectItems.forEach(function (b) { b.addEventListener("click", sync); });
+})();

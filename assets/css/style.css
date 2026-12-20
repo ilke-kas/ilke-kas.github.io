@@ -2225,3 +2225,23 @@ textarea.form-input::-webkit-resizer { display: none; }
 
 .cta-status { display: block; }
 .cta-dot { display: inline-block; margin-right: 8px; vertical-align: middle; }
+
+/* project one-liners and course toggle */
+.project-desc {
+  color: var(--light-gray-70);
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: var(--fw-300);
+  margin: 4px 0 0 10px;
+}
+.course-toggle {
+  display: block;
+  margin: 10px auto 0;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: 1px solid var(--jet);
+  color: var(--light-gray);
+  font-size: 14px;
+  transition: var(--transition-1);
+}
+.course-toggle:hover { color: var(--orange-yellow-crayola); border-color: var(--orange-yellow-crayola); }
