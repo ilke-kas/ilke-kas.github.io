@@ -2245,3 +2245,5 @@ textarea.form-input::-webkit-resizer { display: none; }
   transition: var(--transition-1);
 }
 .course-toggle:hover { color: var(--orange-yellow-crayola); border-color: var(--orange-yellow-crayola); }
+
+.about-text .inline-link { display: inline; color: var(--orange-yellow-crayola); text-decoration: underline; font-weight: var(--fw-500); }
